@@ -1,5 +1,5 @@
 [project]
-name = "texflow"
+name = "iflow-mcp_aaronsb-texflow"
 version = "0.2.0"
 description = "TeXFlow - A document authoring and composition MCP server"
 readme = "README.md"
